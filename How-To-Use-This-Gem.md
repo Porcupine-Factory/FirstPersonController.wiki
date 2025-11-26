@@ -1,1 +1,1 @@
-https://www.youtube.com/watch?v=O7rtXNlCNQQ
+[![O3DE First Person Controller Gem - Full Setup + Tutorial](https://porcupinesystems.com/wp-content/uploads/2025/10/first-person-controller.gif)](https://www.youtube.com/watch?v=O7rtXNlCNQQ)
